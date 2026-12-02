@@ -9,6 +9,10 @@
 
 > 💡 ایده و طراحی: **آرشام تاجیک** ([@ArshamTajik](https://github.com/ArshamTajik))
 
+## 📥 Download
+
+[**⬇️ Download Finglish Keyboard (ZIP)**](https://github.com/ArshamTajik/Finglish-Keyboard/archive/refs/heads/main.zip)
+
 ---
 
 ## 🎯 چطور کار می‌کند؟
