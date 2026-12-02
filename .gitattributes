@@ -1,0 +1,3 @@
+# Keep exact bytes: the .klc is UTF-16 and the .ahk needs its UTF-8 BOM + CRLF
+*.klc binary
+*.ahk -text
